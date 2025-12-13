@@ -590,10 +590,10 @@ main {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  max-width: 520px;
-  padding: 19px 17px;
-  border-radius: 19.2px;
-  gap: 14.5px;
+  max-width: 32.5rem;
+  padding: 1.1875rem 1.0625rem;
+  border-radius: 1.2rem;
+  gap: 0.90625rem;
 }
 
 #order-tracking-title {
@@ -610,18 +610,18 @@ main {
 }
 
 #order-tracking-title > button {
-  width: 28px;
-  height: 28px;
+  width: 1.75rem;
+  height: 1.75rem;
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
 }
 
 #order-tracking-title > button:hover {
   background: #eef2ff;
-  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
-  transform: translateY(-1px);
+  box-shadow: 0 0.625rem 1.25rem rgba(15, 23, 42, 0.12);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
@@ -629,75 +629,75 @@ main {
   color: rgb(15, 23, 42);
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 1.3px;
+  letter-spacing: 0.08125rem;
   text-transform: uppercase;
 }
 
 #order-tracking-title > div > span {
   color: var(--light-grey-text);
-  font-size: 12.5px;
-  margin-top: 2.5px;
+  font-size: 0.78125rem;
+  margin-top: 0.15625rem;
 }
 
 #order-status {
-  padding: 12px;
+  padding: 0.75rem;
   background-color: rgb(249, 250, 251);
   color: rgb(15, 23, 42);
-  border: 1px solid rgb(229, 231, 235);
-  border-radius: 19.2px;
+  border: 0.0625rem solid rgb(229, 231, 235);
+  border-radius: 1.2rem;
   text-align: left;
   display: flex;
   flex-direction: column;
   align-items: start;
-  gap: 5.5px;
+  gap: 0.34375rem;
 }
 
 #order-status > :first-child {
   background-color: rgba(249, 115, 22, 0.06);
   color: rgb(180, 83, 9);
-  border: 1px solid rgba(249, 115, 22, 0.5);
+  border: 0.0625rem solid rgba(249, 115, 22, 0.5);
   border-radius: 999px;
-  padding: 5px 10px;
-  font-size: 13px;
+  padding: 0.3125rem 0.625rem;
+  font-size: 0.8125rem;
 }
 
 #order-status > :nth-child(2) {
-  font-size: 13px;
+  font-size: 0.8125rem;
   color: rgb(15, 23, 42);
 }
 
 #order-status > :last-child {
   color: rgb(107, 114, 128);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 #order-items {
   display: flex;
   flex-direction: column;
   text-align: left;
-  padding: 10.5px 12px;
-  border: 1px solid rgb(229, 231, 235);
-  border-radius: 19.2px;
-  gap: 5.5px;
+  padding: 0.65625rem 0.75rem;
+  border: 0.0625rem solid rgb(229, 231, 235);
+  border-radius: 1.2rem;
+  gap: 0.34375rem;
 }
 
 #order-items > h3 {
   color: rgb(15, 23, 42);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
-  letter-spacing: 1.3px;
+  letter-spacing: 0.08125rem;
   text-transform: uppercase;
 }
 
 #order-items > p {
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: 500;
   color: rgb(17, 24, 39);
 }
 
 #order-items span {
   color: rgb(107, 114, 128);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: normal;
 }
 
@@ -705,46 +705,46 @@ main {
   text-align: left;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 0.3125rem;
 }
 
 #tracking > div {
   color:rgb(107, 114, 128);
-  font-size: 13px;
+  font-size: 0.8125rem;
   display: flex;
-  gap: 9px;
+  gap: 0.5625rem;
   align-items: center;
 }
 
 .tracking-dot {
-  width: 12px;
-  height: 12px;
+  width: 0.75rem;
+  height: 0.75rem;
   border-radius: 999px;
-  border: 2px solid #e5e7eb;
+  border: 0.125rem solid #e5e7eb;
   background: #ffffff;
 }
 
 .tracking-dot-active {
   background-color: #f97316;
   border-color: #f97316;
-  box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.25);
+  box-shadow: 0 0 0 0.125rem rgba(249, 115, 22, 0.25);
   transform: scale(1.05);
 }
 
 .close-tracking-button {
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  padding: 7px 14.5px;
+  padding: 0.4375rem 0.90625rem;
   align-self: flex-end;
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
 } 
 
 .close-tracking-button:hover {
   border-color: #d1d5db;
   background: #f9fafb;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-  transform: translateY(-1px);
+  box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
@@ -764,10 +764,10 @@ main {
   background-color: var(--white);
   display: flex;
   flex-direction: column;
-  max-width: 520px;
-  padding: 19px 17px;
-  border-radius: 19.2px;
-  gap: 14.5px;
+  max-width: 32.5rem;
+  padding: 1.1875rem 1.0625rem;
+  border-radius: 1.2rem;
+  gap: 0.90625rem;
 }
 
 #open-orders-title {
@@ -784,18 +784,18 @@ main {
 }
 
 #open-orders-title > button {
-  width: 28px;
-  height: 28px;
+  width: 1.75rem;
+  height: 1.75rem;
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
 }
 
 #open-orders-title > button:hover {
   background: #eef2ff;
-  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
-  transform: translateY(-1px);
+  box-shadow: 0 0.625rem 1.25rem rgba(15, 23, 42, 0.12);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
@@ -803,44 +803,44 @@ main {
   color: rgb(15, 23, 42);
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 1.3px;
+  letter-spacing: 0.08125rem;
   text-transform: uppercase;
 }
 
 #open-orders-title > div > span {
   color: var(--light-grey-text);
-  font-size: 12.5px;
-  margin-top: 2.5px;
+  font-size: 0.78125rem;
+  margin-top: 0.15625rem;
 }
 
 #orders-container {
   display: flex;
   flex-direction: column;
   text-align: left;
-  border-radius: 19.2px;
-  gap: 5.5px;
-  max-height: 260px;
+  border-radius: 1.2rem;
+  gap: 0.34375rem;
+  max-height: 16.25rem;
   overflow-y: scroll;
 }
 
 #no-orders-js {
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: normal;
-  border: 1px dashed rgb(229, 231, 235);
-  border-radius: 19.2px;
-  padding: 10.5px 11px;
+  border: 0.0625rem dashed rgb(229, 231, 235);
+  border-radius: 1.2rem;
+  padding: 0.65625rem 0.6875rem;
 }
 
 .order-item { 
-  border: 1px solid rgb(229, 231, 235);
+  border: 0.0625rem solid rgb(229, 231, 235);
   background-color: rgb(249, 250, 251);
-  padding: 17px 19px;
-  border-radius: 19.2px;
+  padding: 1.0625rem 1.1875rem;
+  border-radius: 1.2rem;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0.625rem;
 }
 
 .order-item-title {
@@ -855,29 +855,29 @@ main {
 
 .order-item-title > div > h4 {
   color: rgb(15, 23, 42);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
 }
 
 .order-item-title > div > span {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: rgb(107, 114, 128);
 }
 
 .order-item-title > span {
   color: rgb(107, 114, 128);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 .order-item-content {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0.25rem;
 }
 
 .order-item-content > p {
   color: rgb(107, 114, 128);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 .order-item-content > p > strong {
@@ -886,9 +886,9 @@ main {
 
 .order-item > button {
   align-self: flex-end;
-  padding: 7px 14.5px;
+  padding: 0.4375rem 0.90625rem;
   color: rgb(107, 114, 128);
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   background-color: rgb(255, 255, 255);
   border-radius: 999px;
 }
@@ -897,25 +897,25 @@ main {
   cursor: pointer;
   border-color: #d1d5db;
   background: #f9fafb;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-  transform: translateY(-1px);
+  box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08);
+  transform: translateY(-0.0625rem);
 }
 
 .close-tracking-button {
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  padding: 7px 14.5px;
+  padding: 0.4375rem 0.90625rem;
   align-self: flex-end;
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
-  margin-top: 10px;
+  margin-top: 0.625rem;
 } 
 
 .close-tracking-button:hover {
   border-color: #d1d5db;
   background: #f9fafb;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-  transform: translateY(-1px);
+  box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
@@ -936,11 +936,11 @@ main {
   background-color: var(--white);
   display: flex;
   flex-direction: column;
-  max-width: 520px;
-  padding: 19px 17px;
-  border-radius: 19.2px;
-  gap: 14.5px;
-  width: 500px;
+  max-width: 32.5rem;
+  padding: 1.1875rem 1.0625rem;
+  border-radius: 1.2rem;
+  gap: 0.90625rem;
+  width: 31.25rem;
 }
 
 #historic-title {
@@ -957,18 +957,18 @@ main {
 }
 
 #historic-title > button {
-  width: 28px;
-  height: 28px;
+  width: 1.75rem;
+  height: 1.75rem;
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
 }
 
 #historic-title > button:hover {
   background: #eef2ff;
-  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
-  transform: translateY(-1px);
+  box-shadow: 0 0.625rem 1.25rem rgba(15, 23, 42, 0.12);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
@@ -976,45 +976,45 @@ main {
   color: rgb(15, 23, 42);
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 1.3px;
+  letter-spacing: 0.08125rem;
   text-transform: uppercase;
 }
 
 #historic-title > div > span {
   color: var(--light-grey-text);
-  font-size: 12.5px;
-  margin-top: 2.5px;
+  font-size: 0.78125rem;
+  margin-top: 0.15625rem;
 }
 
 #historic-order-container {
   display: flex;
   flex-direction: column;
   text-align: left;
-  border-radius: 19.2px;
-  gap: 5.5px;
-  max-height: 260px;
+  border-radius: 1.2rem;
+  gap: 0.34375rem;
+  max-height: 16.25rem;
   overflow-y: scroll;
 }
 
 #no-historic-js {
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   font-weight: normal;
-  border: 1px dashed rgb(229, 231, 235);
-  border-radius: 19.2px;
-  padding: 10.5px 11px;
+  border: 0.0625rem dashed rgb(229, 231, 235);
+  border-radius: 1.2rem;
+  padding: 0.65625rem 0.6875rem;
 }
 
 .historic-order-item { 
   width: 100%;
-  border: 1px solid rgb(229, 231, 235);
+  border: 0.0625rem solid rgb(229, 231, 235);
   background-color: rgb(249, 250, 251);
-  padding: 17px 19px;
-  border-radius: 19.2px;
+  padding: 1.0625rem 1.1875;
+  border-radius: 1.2rem;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0.625rem;
 }
 
 .historic-order-item-title {
@@ -1029,29 +1029,29 @@ main {
 
 .historic-order-title > div > h4 {
   color: rgb(15, 23, 42);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
 }
 
 .historic-order-title > div > span {
-  font-size: 12px;
+  font-size: 0.75rem;
   color: rgb(107, 114, 128);
 }
 
 .historic-order-title > span {
   color: rgb(107, 114, 128);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 .historic-order-content {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0.25rem;
 }
 
 .historic-order-content > p {
   color: rgb(107, 114, 128);
-  font-size: 12px;
+  font-size: 0.75rem;
 }
 
 .historic-order-content > p > strong {
@@ -1060,9 +1060,9 @@ main {
 
 .historic-order-item > button {
   align-self: flex-end;
-  padding: 7px 14.5px;
+  padding: 0.4375rem 0.90625rem;
   color: rgb(107, 114, 128);
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   background-color: rgb(255, 255, 255);
   border-radius: 999px;
 }
@@ -1070,18 +1070,18 @@ main {
 .close-historic-button {
   background-color: rgb(249, 250, 251);
   color: rgb(107, 114, 128);
-  padding: 7px 14.5px;
+  padding: 0.4375rem 0.90625rem;
   align-self: flex-end;
-  border: 1px solid rgb(209, 213, 219);
+  border: 0.0625rem solid rgb(209, 213, 219);
   border-radius: 999px;
-  margin-top: 10px;
+  margin-top: 0.625rem;
 } 
 
 .close-historic-button:hover {
   border-color: #d1d5db;
   background: #f9fafb;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-  transform: translateY(-1px);
+  box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08);
+  transform: translateY(-0.0625rem);
   cursor: pointer;
 }
 
