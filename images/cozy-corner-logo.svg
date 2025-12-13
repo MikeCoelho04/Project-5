@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="320" height="80" viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cozyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ícone circular -->
+  <g transform="translate(10,10)">
+    <circle cx="30" cy="30" r="30" fill="url(#cozyGradient)" opacity="0.2" />
+    <circle cx="30" cy="30" r="24" fill="url(#cozyGradient)" />
+    <circle cx="30" cy="30" r="19" fill="#ffffff" />
+    <text x="30" y="34"
+          text-anchor="middle"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-weight="700"
+          font-size="16"
+          fill="#ea580c">
+      CC
+    </text>
+  </g>
+
+  <!-- Texto alinhado verticalmente com o símbolo -->
+  <g transform="translate(90,36)">
+    <text x="0" y="0"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-weight="700"
+          font-size="22"
+          fill="#0f172a">
+      Cozy Corner
+    </text>
+
+    <text x="0" y="20"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+          font-weight="400"
+          font-size="11"
+          fill="#6b7280">
+      Comfort food · warm vibes
+    </text>
+  </g>
+</svg>

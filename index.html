@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Meta tags -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Title & Favicon -->
+
+  <title>Cozy Corner - Home</title>
+  <link rel="icon" tyoe="image/svg+xml" href="images/favicon-cozy-corner.svg">
+
+  <!-- Styles Sheets -->
+
+  <link rel="stylesheet" href="css/index.css">
+
+</head>
+<body>
+
+  <div id="app-container">
+
+    <!-- Header -->
+
+    <header>
+
+      <img src="images/cozy-corner-logo.svg" alt="Cozy Corner Logo">
+
+      <div class="header-links">
+
+        <button class="simple-button">🟢 Average deliveries in <strong>35 min</strong></button>
+        <button class="simple-button">🔔 Track order</button>
+        <button class="orange-button" onclick="openOpenOrders()">
+          View active orders
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+      </div>
+
+    </header>
+
+    <!-- Main -->
+
+    <main>
+
+      <!-- Left Side -->
+
+      <section id="left-side">
+
+        <div class="banner">
+
+          <span class="simple-span">
+            New version · 
+            <span>Order Tracking App</span>
+          </span>
+
+          <h1 class="banner-title">Track your <span>order</span> from the kitchen to your door.</h1>
+
+          <p class="banner-description">Escolhe os teus pratos favoritos, vê o tempo estimado de entrega a atualizar com base na morada e acompanha o estado do pedido passo a passo.</p>
+
+          <div class="banner-buttons">
+            <button class="orange-button">Start a new order</button>
+            <button class="simple-button" onclick="openHistoric()">View history</button>
+          </div>
+          
+          <div class="banner-highlights">
+            <span>
+              <i class="fa-solid fa-circle"></i> 
+              Order status: <strong>Order received</strong>
+            </span>
+            <span>⏱️ Automatic delivery time update</span>
+          </div>
+
+        </div>
+
+        <div class="menu">
+
+          <div class="menu-header">
+
+            <div class="menu-title">
+              <h2>COSY CORNER MENU</h2>
+              <p>Each dish has an average preparation time — used in calculating the estimated delivery time.</p>
+            </div>
+
+            <div class="menu-item-filter">
+              <button class="active">All</button>
+              <button class="filter-button">Starters</button>
+              <button class="filter-button">Main Courses</button>
+              <button class="filter-button">Desserts</button>
+              <button class="filter-button">Drinks</button>
+            </div>
+
+          </div>
+
+          <div id="menu-items">
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- Right Side -->
+
+      <aside class="cart">
+        
+        <div class="cart-title">
+          <h4>Shopping Cart & Estimate</h4>
+          <p>Delivery time varies depending on the dishes and address.</p>
+        </div>
+
+        <div id="cart-items-container">
+          <p id="default-text">Your cart is empty. Add some dishes to see the delivery estimate. 🍽️</p>
+        </div>
+
+        <div class="delivery-zone">
+
+          <div>
+            <p>Delivery area</p>
+            <select id="delivery-zone-options">
+              <option value="Nearby">Nearby (up to 2 km)</option>
+              <option value="Medium" selected>Medium (2-5 km)</option>
+              <option value="Far away">Far (5-10 km)</option>
+            </select>
+          </div>
+
+          <h3 id="estimate-delivery-time">Estimate: — min</h3>
+          <p id="delivery-zone-comment">Add at least one item so we can calculate the preparation and delivery time.</p>
+
+        </div>
+
+        <section class="cart-summary">
+
+          <div>
+            <p>Subtotal</p>
+            <p id="items-total-price">0.00 €</p>
+          </div>
+
+          <div>
+            <p>Delivery fee (estimated)</p>
+            <p id="delivery-fee">—</p>
+          </div>
+
+          <div>
+            <strong>Estimated total</strong>
+            <strong id="total-price">0.00 €</strong>
+          </div>
+
+          <button id="compelte-order-button" type="button" class="place-order" disabled onclick="newOrder()">Finalize order & track it</button>
+          
+        </section>
+
+      </aside>
+
+    </main>
+
+  </div>
+
+    <!-- 
+
+    POP UPS Not shown by default!
+
+    -->
+
+      <!-- Order Tracking -->
+
+  <section id="order-tracking">
+
+    <div class="order-tracking-container">
+
+      <div id="order-tracking-title">
+      </div>
+  
+      <div id="order-status">
+        <span>Current status: <strong id="order-status-value"></strong></span>
+        <span>Total estimate: <strong id="order-time-js"></strong></span>
+        <p>Delivery times are simulated based on the items in the order and the delivery zone.</p>
+      </div>
+  
+      <div id="order-items">
+        <h3>ORDERED ITEMS</h3>
+      </div>
+  
+      <div id="tracking">
+        <div>
+          <div class="tracking-dot tracking-dot-active"></div>
+          Order received
+        </div>
+        <div>
+          <div class="tracking-dot"></div>
+          To be prepared
+        </div>
+        <div>
+          <div class="tracking-dot"></div>
+          Ready
+        </div>
+        <div>
+          <div class="tracking-dot"></div>
+          On the way
+        </div>
+        <div>
+          <div class="tracking-dot"></div>
+          Delivered
+        </div>
+      </div>
+
+      <button class="close-tracking-button" onclick="closeTrackingModal()">Close</button>
+
+    </div>
+
+  </section>
+
+      <!-- Open Orders -->
+
+  <section id="open-orders">
+
+    <div class="open-orders-container">
+
+      <div id="open-orders-title">
+        <div>
+          <h2>OPEN ORDERS</h2>
+          <span>You can see the status of orders that have not yet been delivered.</span>
+        </div>
+        <button onclick="closeOpenOrders()">x</button>
+      </div>
+  
+      <div id="orders-container">
+        <div id="no-orders-js">
+          There are currently no active orders. Complete an order to view it here.
+        </div>
+      </div>
+
+      <button class="close-tracking-button" onclick="closeOpenOrders()">Close</button>
+
+    </div>
+
+  </section>
+
+      <!-- Historic -->
+
+  <section id="historic">
+
+    <div class="historic-container">
+
+      <div id="historic-title">
+        <div>
+          <h2>ORDER HISTORY</h2>
+          <span>List of all simulated requests in this session.</span>
+        </div>
+        <button onclick="closeHistoric()">x</button>
+      </div>
+  
+      <div id="historic-order-container">
+        <div id="no-historic-js">
+          You haven't placed any orders yet.
+        </div>
+      </div>
+
+      <button class="close-historic-button" onclick="closeHistoric()">Close</button>
+
+    </div>
+
+  </section>
+
+
+  <!-- Scripts -->
+
+    <!-- Font Awesome (For some icons used) -->
+
+  <script src="https://kit.fontawesome.com/b957a6364d.js" crossorigin="anonymous"></script>
+
+    <!-- Own Scripts -->
+
+  <script type="module" src="js/index.js"></script>
+
+</body>
+</html>
